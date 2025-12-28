@@ -1,0 +1,47 @@
+[33mcommit c7ebe42056ecc29596b813d8dfb0d567c9995b5a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Reflog: HEAD@{0} (PhongMauLieu <kyphong1407ht@gmail.com>)
+Reflog message: commit: test
+Author: PhongMauLieu <kyphong1407ht@gmail.com>
+Date:   Sun Dec 28 14:23:59 2025 +0700
+
+    test
+
+[33mcommit af2cea07f7014c380770762d8bc0b84c0e2f3dce[m
+Reflog: HEAD@{1} (PhongMauLieu <kyphong1407ht@gmail.com>)
+Reflog message: checkout: moving from IotMana to master
+Author: PhongMauLieu <kyphong1407ht@gmail.com>
+Date:   Sun Dec 28 13:43:15 2025 +0700
+
+    Iot Management V1
+
+[33mcommit a5c92f019444d5e4894c1dcbaca9f61a34b64b0e[m[33m ([m[1;32mIotMana[m[33m)[m
+Reflog: HEAD@{2} (PhongMauLieu <kyphong1407ht@gmail.com>)
+Reflog message: commit: Iot Management
+Author: PhongMauLieu <kyphong1407ht@gmail.com>
+Date:   Sun Dec 28 14:00:19 2025 +0700
+
+    Iot Management
+
+[33mcommit af2cea07f7014c380770762d8bc0b84c0e2f3dce[m
+Reflog: HEAD@{3} (PhongMauLieu <kyphong1407ht@gmail.com>)
+Reflog message: checkout: moving from master to IotMana
+Author: PhongMauLieu <kyphong1407ht@gmail.com>
+Date:   Sun Dec 28 13:43:15 2025 +0700
+
+    Iot Management V1
+
+[33mcommit af2cea07f7014c380770762d8bc0b84c0e2f3dce[m
+Reflog: HEAD@{4} (PhongMauLieu <kyphong1407ht@gmail.com>)
+Reflog message: checkout: moving from IotMana to master
+Author: PhongMauLieu <kyphong1407ht@gmail.com>
+Date:   Sun Dec 28 13:43:15 2025 +0700
+
+    Iot Management V1
+
+[33mcommit af2cea07f7014c380770762d8bc0b84c0e2f3dce[m
+Reflog: HEAD@{5} (PhongMauLieu <kyphong1407ht@gmail.com>)
+Reflog message: commit (initial): Iot Management V1
+Author: PhongMauLieu <kyphong1407ht@gmail.com>
+Date:   Sun Dec 28 13:43:15 2025 +0700
+
+    Iot Management V1
